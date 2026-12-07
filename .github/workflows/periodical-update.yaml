@@ -9,6 +9,9 @@ on:
   schedule: 
     - cron:  '30 * * * *'
 
+permissions:
+  contents: write   # 新增此行
+  
 jobs:
   build:
     name: Generate GeoIP2 database
